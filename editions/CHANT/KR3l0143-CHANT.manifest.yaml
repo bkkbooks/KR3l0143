@@ -1,0 +1,28 @@
+canonical_identifier: bkk:krp/KR3l0143/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR3l0143/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 王浮神異記
+  identifiers:
+    krp: KR3l0143
+  tags:
+    kr-categories: KR3l
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR3l0143.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR3l0143_001-CHANT.yaml, hash: 'sha256:ec71e7339321a632d8e49cc5863a11cf005f34cc051057975b6e839a23367104'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3l0143_001-CHANT.markers.yaml, hash: 'sha256:81322645baabbb8f3d3bf32c71cd9da70faa63635fea3ce06df2a321c6dd77d7'}
+table_of_contents:
+- ref: {seq: 1, marker_id: KR3l0143_CHANT_001-1a.1-h, span: [body, 0, 424]}
+  label: 王浮神異記
+  type: section
+  level: 1
+hash: sha256:0cfcb56a92d2fdb4ca4fee11a56ce2332d6b01c1e6371d4dcd85abc46ee128c3
