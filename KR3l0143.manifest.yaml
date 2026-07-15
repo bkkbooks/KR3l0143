@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3l0143/v1
 canonical_location: https://kanripo.org/bkk/KR3l0143/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 王浮神異記
   identifiers:
@@ -17,14 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - seq: 1
-    filename: KR3l0143_001.yaml
-    hash: sha256:ec71e7339321a632d8e49cc5863a11cf005f34cc051057975b6e839a23367104
+  - {seq: 1, filename: KR3l0143_001.yaml, hash: 'sha256:ada4fa8a7462dac7cbd1654c23421542516b5d7ea9c2295040a8f6a81ad961e0'}
   markers:
-  - seq: 1
-    role: markers
-    filename: assets/KR3l0143_001.markers.yaml
-    hash: sha256:dc82b0bff99a012dca779e0732082ad21e3321a2abc3a5b7ee6c0b873eb18872
+  - {seq: 1, role: markers, filename: assets/KR3l0143_001.markers.yaml, hash: 'sha256:e05b16c8bf060cb50cb861a2d9d90560e7f337e38e94b578eb2c96643ffb1096'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,4 +31,7 @@ table_of_contents:
   label: 王浮神異記
   type: section
   level: 1
-hash: sha256:8da6c6992de0be7d8f18c6658e1721f7b8b4cd89a907e4e264fe448e658ea424
+hash: sha256:669c9df63e5ca212e01d91d2bf5219ec3978fd92e25a4de1233e494e9d6fb83e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

@@ -21,7 +21,13 @@ assets:
   markers:
   - {seq: 1, role: markers, filename: assets/KR3l0143_001-CHANT.markers.yaml, hash: 'sha256:81322645baabbb8f3d3bf32c71cd9da70faa63635fea3ce06df2a321c6dd77d7'}
 table_of_contents:
-- ref: {seq: 1, marker_id: KR3l0143_CHANT_001-1a.1-h, span: [body, 0, 424]}
+- ref:
+    seq: 1
+    marker_id: KR3l0143_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 424
   label: 王浮神異記
   type: section
   level: 1
